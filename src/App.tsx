@@ -1,9 +1,3 @@
-function App() {
-  return (
-    <>
-      <h1 className="text-3xl font-bold text-blue-600">iVintage</h1>
-    </>
-  );
-}
+const App = () => <div>iVintage</div>;
 
 export default App;
