@@ -68,6 +68,9 @@
 /* Colors reference the variables above, so one class works in both themes:
    bg-background, bg-surface, text-foreground, text-secondary, border-elements... */
 @theme inline {
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 40rem;
+  --breakpoint-desktop: 75rem;
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);

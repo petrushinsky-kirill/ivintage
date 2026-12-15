@@ -1,12 +1,12 @@
-import { useTheme } from "./hooks/use-theme";
+import { Route, Routes } from "react-router";
+import { HomePage } from "./modules/HomePage/home-page";
 
 const App = () => {
-  const { theme, setTheme } = useTheme();
   return (
-    <div>
-      iVintage{" "}
-      <button onClick={() => setTheme(theme === "dark" ? "light" : "dark")}>Change theme</button>
-    </div>
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="*" element={<p>Page not found</p>} />
+    </Routes>
   );
 };
 
