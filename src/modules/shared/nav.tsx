@@ -9,20 +9,18 @@ const NAV_LINKS = [
 
 export const Navbar = () => {
   return (
-    <nav>
-      <ul className="flex flex-col gap-3 tablet:flex-row tablet:gap-6 desktop:gap-12 items-center">
+    <nav className="tablet:flex tablet:self-stretch">
+      <ul className="flex flex-col gap-3 tablet:flex-row tablet:gap-6 desktop:gap-12 items-center tablet:items-stretch">
         {NAV_LINKS.map((link) => (
           <li
             key={link.path}
-            className="flex items-center justify-center px-2 tablet:px-4 desktop:px-6"
+            className="flex items-center justify-center px-2 tablet:px-4 desktop:px-6 tablet:items-stretch"
           >
             <NavLink
               to={link.path}
               className={({ isActive }) =>
-                `border-b-2 pt-2 pb-1.5 font-semibold tablet:pt-4 tablet:pb-3.5 desktop:pt-6 desktop:pb-5.5 ${
-                  isActive
-                    ? "border-foreground text-foreground"
-                    : "border-transparent text-secondary"
+                `relative pt-2 pb-1.5 font-semibold tablet:flex tablet:items-center tablet:py-0 after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:content-[''] after:bg-foreground after:origin-center after:transition-transform after:duration-200 after:ease-out ${
+                  isActive ? "text-foreground after:scale-x-100" : "text-secondary after:scale-x-0"
                 }`
               }
             >
